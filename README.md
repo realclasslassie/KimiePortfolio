@@ -1,16 +1,32 @@
-# React + Vite
+# Personal Developer Portfolio — Kimie Lorine P. Escamos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Single Page Application (SPA) developer and creative portfolio built with **React**, **Vite**, and **Tailwind CSS**, featuring an interactive visual-novel style virtual assistant (**Zane Fender**).
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** https://realclasslassie.github.io/KimiePortfolio/  
+📂 **Repository:** https://github.com/realclasslassie/KimiePortfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Responsive Multi-Section Layout:** Navigation bar with mobile menu toggle, Hero intro, About & Education/Experience timeline, Skills breakdown, Technical & Creative Project showcases, and Contact section.
+- **Persistent Dark / Light Mode:** Toggles between crimson-and-black dark mode and light mode using `useState`, `useEffect`, and `localStorage`.
+- **Dynamic Filtering & Keyword Search:** Real-time category filtering and keyword search across technical and creative works powered by `useMemo`.
+- **Interactive Project Details Modal:** Inspect full project summaries, key highlights, tech tags, and repository links with `Escape` key and backdrop close support.
+- **Interactive Zane Fender Assistant:** Visual-novel style dialogue widget with selectable prompts and video/portrait fallback.
+- **Validated Contact Form:** Controlled form with client-side validation connected to Formspree.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React 19, Vite, Tailwind CSS v4
+- **Deployment:** GitHub Pages (`gh-pages`)
+
+---
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
