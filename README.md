@@ -2,6 +2,7 @@
 
 A Single Page Application (SPA) developer and creative portfolio built with **React**, **Vite**, and **Tailwind CSS**, featuring an interactive visual-novel style virtual assistant (**Zane Fender**).
 
+🌐 **Live Demo:** https://realclasslassie.github.io/KimiePortfolio/  
 📂 **Repository:** https://github.com/realclasslassie/KimiePortfolio
 
 ---
